@@ -1,29 +1,25 @@
 # Thanh Nguyên (`zitnguyen`)
 
-**Full-stack Developer · Web & Mobile**
+**Aspiring Business Analyst · Full-stack development background**
 
-Mình xây ứng dụng web và mobile từ đầu đến cuối: giao diện, API, cơ sở dữ liệu và triển khai.
+I turn real-world problems into clear requirements that developers can build from. Having built web and mobile apps myself, I understand both the business side and what it takes to implement it.
 
-```ts
-const zit = {
-  focus:    ["React", "Node.js", "MongoDB"],
-  alsoUses: ["TypeScript", "Java / Spring Boot", "PHP / Laravel", "React Native"],
-  likes:    ["realtime", "microservices"],
-};
-```
+## 🎯 What I focus on
 
-## 🛠️ Kỹ năng
+- **Requirements:** gathering and structuring functional and non-functional requirements
+- **Specification:** Software Requirements Specification (SRS), feature descriptions, user roles and permissions
+- **Modeling:** use case diagrams, business flows, class and database design
+- **Bridging:** explaining technical constraints in plain language
 
-**Ngôn ngữ**<br>
-<img src="https://skillicons.dev/icons?i=js,ts,java,php,html,css" alt="JavaScript, TypeScript, Java, PHP, HTML, CSS" />
+## 🧰 Skills
 
-**Frontend & Mobile**<br>
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,redux,materialui" alt="React, Vite, Tailwind CSS, Redux, Material UI" />
-&nbsp;+ React Native (Expo)
+| Area | Skills |
+|---|---|
+| Analysis & documentation | SRS, use case modeling, role–permission matrix, system documentation |
+| Data | Data modeling, SQL (MySQL, PostgreSQL), MongoDB |
+| Technical background | REST API, JavaScript / TypeScript, React, Node.js, Java, PHP |
+| Tools | Git, Docker |
 
-**Backend**<br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,laravel,spring" alt="Node.js, Express, Laravel, Spring" />
-&nbsp;+ Socket.IO, JWT, REST API
+## 📚 Domains I have worked on
 
-**Dữ liệu & Hạ tầng**<br>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite,docker,rabbitmq,nginx,git" alt="MongoDB, MySQL, PostgreSQL, SQLite, Docker, RabbitMQ, Nginx, Git" />
+Education management · Online learning · Restaurant ordering
