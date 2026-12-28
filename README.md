@@ -7,4 +7,4 @@ Business Analyst with 2 years of experience, focused on education, with a web an
 **Development**: JavaScript, TypeScript, React, Node.js, Java, PHP  
 **Tools**: Git, Docker
 
-Domains: education and e-learning (main), restaurant ordering.
+Domains: education, e-learning.
