@@ -1,6 +1,6 @@
 ### Thanh Nguyên
 
-Business Analyst with a web and mobile development background.
+Business Analyst with 2 years of experience and a web and mobile development background.
 
 **Analysis**: requirements gathering, SRS, use case diagrams, data modeling  
 **Data**: MySQL, PostgreSQL, MongoDB  
